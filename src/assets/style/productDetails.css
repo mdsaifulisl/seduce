@@ -1,0 +1,22 @@
+.size-label {
+    display: inline-flex;
+    align-items: center;
+    padding: 8px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    border: 1px solid #f2f2f2;
+
+  }
+  
+  .size-label input[type="radio"] {
+    margin-right: 6px;
+    margin-bottom: 0;
+
+  }
+  
+  .size-label:hover {
+    background-color: #e9ecef;
+    border-color: #007bff;
+  }
+  

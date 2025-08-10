@@ -1,0 +1,58 @@
+.add-product-panel {
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    padding: 24px;
+    max-width: 500px;
+    margin: 0 auto;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  }
+  
+  .add-product-panel h3 {
+    margin-bottom: 20px;
+    font-size: 1.5rem;
+    color: #333;
+    text-align: center;
+  }
+  
+  .add-product-panel form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+  }
+  
+  .add-product-panel input,
+  .add-product-panel textarea,
+  .add-product-panel select,
+  .add-product-panel button {
+    font-size: 1rem;
+    padding: 10px 12px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    outline: none;
+  }
+  
+  .add-product-panel textarea {
+    resize: vertical;
+    min-height: 80px;
+  }
+  
+  .add-product-panel input:focus,
+  .add-product-panel textarea:focus,
+  .add-product-panel select:focus {
+    border-color: #007bff;
+    box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.2);
+  }
+  
+  .add-product-panel button {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    transition: background-color 0.3s ease;
+    cursor: pointer;
+  }
+  
+  .add-product-panel button:hover {
+    background-color: #0056b3;
+  }
+  
